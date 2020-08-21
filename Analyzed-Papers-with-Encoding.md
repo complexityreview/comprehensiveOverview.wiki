@@ -1,4 +1,4 @@
-[Download as an Excel file](https://github.com/complexityreview/jbr/blob/gh-pages/AnalyzedPapers.xlsx).
+[Download as an Excel file](https://github.com/complexityreview/jbr/blob/gh-pages/AnalyzedPapers.xlsx)
 
 <table>
     <tr>
