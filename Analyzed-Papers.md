@@ -1,3 +1,5 @@
+Download as an Excel file.
+
 <table>
     <tr>
         <td>BibRef</td>
