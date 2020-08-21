@@ -1,9 +1,10 @@
 Welcome to the jbr wiki!
 
+This page is about the study that provides a comprehensive overview of complexity research in Business Management. In this study, 130 papers that discuss complexity are analyzed. In the analysis, the features listed below are used. In the remainder of this page, you can find the papers with encoding based on these features.
 
 <div id="table_Features">
 <table>
-<caption>Identified features of the morphological box</caption>
+<caption>Features of papers used in the study</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;"><strong>Feature</strong></th>
