@@ -1,4 +1,4 @@
-Download as an Excel file.
+[Download as an Excel file](https://github.com/complexityreview/jbr/blob/gh-pages/paperMetadata.xlsx)
 
 <table>
     <tr>
