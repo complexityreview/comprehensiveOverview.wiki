@@ -131,12 +131,12 @@
         <td>complexity theory;organizational evolution;strategic management</td>
         <td>yes</td>
         <td>Business Administration</td>
-        <td>Thinking in new ways about what kind of organizational data to gather and what kind of models to construct</td>
+        <td>Thinking in new ways about what kind of organisational data to gather and what kind of models to construct</td>
         <td>Approach extension</td>
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>no</td>
-        <td>Complexity Theory; Organizational Sciences</td>
+        <td>Complexity Theory; Organisational Sciences</td>
         <td>Understanding and explaining complexity</td>
         <td>Complexity metrics development</td>
         <td>Discussion on Complexity Theory value in the Organizational sciences</td>
@@ -147,8 +147,8 @@
         <td>Not Applicable</td>
         <td>"Anderson</td>
         <td> Philip"</td>
-        <td>Organizational; Complexity Theory</td>
-        <td>Organizational</td>
+        <td>Organisational; Complexity Theory</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>1999</td>
         <td>Perspective: Complexity theory and organization science</td>
@@ -298,8 +298,8 @@
         <td> Gianpaolo and Kaufmann</td>
         <td> Hans Rüdiger and Savastano</td>
         <td> Marco"</td>
-        <td>Organizational; Complexity Theory</td>
-        <td>Organizational</td>
+        <td>Organisational; Complexity Theory</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2018</td>
         <td>Revisiting complexity theory to achieve strategic intelligence</td>
@@ -319,7 +319,7 @@
         <td>Software Engineering</td>
         <td>Proposing complexity metrics</td>
         <td>Complexity metrics development</td>
-        <td>"Focus on error-proneness and relationtion to program changes</td>
+        <td>"Focus on error-proneness and relation to program changes</td>
         <td> performance of individual vs. team"</td>
         <td>Complexity effect analysis</td>
         <td>Complexity and error-correlation analysis</td>
@@ -381,7 +381,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>no</td>
-        <td>Organizational Sciences; Cognitive Sciences; Psychology</td>
+        <td>Organisational Sciences; Cognitive Sciences; Psychology</td>
         <td>Examining complexity and performance</td>
         <td>Complexity effects</td>
         <td>Examining the effects of audit task complexity on audit judgment performance</td>
@@ -392,8 +392,8 @@
         <td>Theoretical</td>
         <td>"Bonner</td>
         <td> Sarah E."</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>1994</td>
         <td>A model of the effects of audit task complexity</td>
@@ -410,7 +410,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>no</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Addressing future risks and issues caused by complexity</td>
         <td>Complexity effects</td>
         <td>Project complexity framework</td>
@@ -422,8 +422,8 @@
         <td>"Botchkarev</td>
         <td> A and Finnigan</td>
         <td> P"</td>
-        <td>Organizational; Project</td>
-        <td>Organizational</td>
+        <td>Organisational; Project</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2015</td>
         <td>Complexity in the Context of Systems Approach to Project Management</td>
@@ -440,7 +440,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>no</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Examining complexity in an industrial area</td>
         <td>Complexity factors</td>
         <td>Application area - complexity of large-scale projects in construction industry</td>
@@ -452,8 +452,8 @@
         <td>"Brockmann</td>
         <td> Christian and Girmscheid</td>
         <td> Gerhard"</td>
-        <td>Organizational; Project</td>
-        <td>Organizational</td>
+        <td>Organisational; Project</td>
+        <td>Organisational</td>
         <td>inproceedings</td>
         <td>2007</td>
         <td>Complexity of megaprojects</td>
@@ -470,7 +470,7 @@
         <td>Literature; Expert case studies; Semi-structured questionnaires</td>
         <td>Other; Case studies and interviews</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Reducing the effects of complexity</td>
         <td>Complexity effects</td>
         <td>"Analysis of the relationships of task complexity</td>
@@ -485,8 +485,8 @@
         <td>"Byström</td>
         <td> Katriina and Järvelin</td>
         <td> Kalervo"</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>1995</td>
         <td>Task complexity affects information seeking and use</td>
@@ -503,7 +503,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>no</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Understanding and explaining complexity</td>
         <td>Complexity factors; Complexity metrics development</td>
         <td>Review</td>
@@ -514,8 +514,8 @@
         <td>Theoretical</td>
         <td>"Campbell</td>
         <td> Donald J"</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>1988</td>
         <td>Task complexity: A review and analysis</td>
@@ -567,7 +567,7 @@
         <td>Process Mining</td>
         <td>Proposing complexity metrics</td>
         <td>Complexity metrics development</td>
-        <td>Novel approach - a metric to analyze the workflow complexity of business processes</td>
+        <td>Novel approach - a metric to analyse the workflow complexity of business processes</td>
         <td>New metrics</td>
         <td>Log-based complexity metrics</td>
         <td>Complexity metrics</td>
@@ -596,7 +596,7 @@
         <td>Software Engineering</td>
         <td>Identifying and reducing complexity</td>
         <td>Complexity factors</td>
-        <td>Specific application area and approach - to analyze the complexity of BPEL Web processes</td>
+        <td>Specific application area and approach - to analyse the complexity of BPEL Web processes</td>
         <td>Specific application area</td>
         <td>Complexity analysis</td>
         <td>Complexity measurements</td>
@@ -622,12 +622,12 @@
         <td>Workflows</td>
         <td>Event log; workflows</td>
         <td>no</td>
-        <td>Software Engineering; Graph Theory; Organizational Sciences; Decision-making</td>
+        <td>Software Engineering; Graph Theory; Organisational Sciences; Decision-making</td>
         <td>Proposing complexity metrics</td>
         <td>Complexity metrics development</td>
-        <td>Novel approach - a metric to analyze the control-flow complexity of business processes</td>
+        <td>Novel approach - a metric to analyse the control-flow complexity of business processes</td>
         <td>Adaptation of metrics</td>
-        <td>Controlflow complexity metrics</td>
+        <td>Control flow complexity metrics</td>
         <td>Complexity metrics</td>
         <td>Using existing tools</td>
         <td>Empirical</td>
@@ -833,8 +833,8 @@
         <td>systematic literature review;business process modeling;modeling quality</td>
         <td>yes</td>
         <td>Business Process Management</td>
-        <td>"Development of a broader framework embracing different aspects of business process modeling quality</td>
-        <td> more attention to different dimensions of business process quality and of the process of modeling"</td>
+        <td>"Development of a broader framework embracing different aspects of business process modelling quality</td>
+        <td> more attention to different dimensions of business process quality and of the process of modelling"</td>
         <td>Framework extension</td>
         <td>Literature</td>
         <td>Not Applicable</td>
@@ -905,7 +905,7 @@
         <td>Business process descriptions</td>
         <td>Business textual information</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Estimating business value based on complexity</td>
         <td>Reasons for applying complexity metrics</td>
         <td>Specific application area - ITIL</td>
@@ -917,8 +917,8 @@
         <td>"Diao</td>
         <td> Yixin and Bhattacharya</td>
         <td> Kamal"</td>
-        <td>Organizational; Process</td>
-        <td>Organizational</td>
+        <td>Organisational; Process</td>
+        <td>Organisational</td>
         <td>inproceedings</td>
         <td>2008</td>
         <td>Estimating business value of IT services through process complexity analysis</td>
@@ -935,7 +935,7 @@
         <td>Business process descriptions</td>
         <td>Business textual information</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Proposing a measurement model of complexity</td>
         <td>Complexity metrics development</td>
         <td>Specific application area - ITIL</td>
@@ -945,8 +945,8 @@
         <td>Not specified</td>
         <td>Empirical</td>
         <td>Yixin Diao and Alexander Keller</td>
-        <td>Organizational; Process</td>
-        <td>Organizational</td>
+        <td>Organisational; Process</td>
+        <td>Organisational</td>
         <td>inproceedings</td>
         <td>2006</td>
         <td>Quantifying the Complexity of IT Service Management Processes</td>
@@ -959,13 +959,13 @@
         <td>readability;integrated reporting;impression management theory;organizational legitimacy theory</td>
         <td>no</td>
         <td>Corporate Finance</td>
-        <td>Other countries; other measures of understanability; ways to make the integrated report more accessible to its wider audience</td>
+        <td>Other countries; other measures of understandability; ways to make the integrated report more accessible to its wider audience</td>
         <td>Metrics extension; New validation studies</td>
         <td>Corporate reports</td>
         <td>Business textual information</td>
         <td>no</td>
         <td>Linguistics</td>
-        <td>Assessing and analyzing textual complexity</td>
+        <td>Assessing and analysing textual complexity</td>
         <td>Complexity measurements</td>
         <td>Specific application area - integrated reports in a South African context</td>
         <td>Specific application area</td>
@@ -993,7 +993,7 @@
         <td>Organizational information</td>
         <td>Other</td>
         <td>no</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Extending complexity framework</td>
         <td>Complexity metrics development</td>
         <td>Finetuning the measurement context of task complexity</td>
@@ -1005,8 +1005,8 @@
         <td>"Efatmaneshnik</td>
         <td> Mahmoud and Handley</td>
         <td> Holly A"</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>inproceedings</td>
         <td>2018</td>
         <td>Revisiting task complexity: A comprehensive framework</td>
@@ -1053,7 +1053,7 @@
         <td>Software characteristics; maintenance costs data</td>
         <td>Software and Architectures</td>
         <td>no</td>
-        <td>Software Engineering; Organizational Sciences</td>
+        <td>Software Engineering; Organisational Sciences</td>
         <td>Examining complexity and maintenance</td>
         <td>Complexity effects</td>
         <td>Focus on relationship between system structure and maintainability</td>
@@ -1083,7 +1083,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Examining complexity in an industrial area</td>
         <td>Complexity metrics development</td>
         <td>Specific application area - large scale construction projects</td>
@@ -1095,8 +1095,8 @@
         <td>"Girmscheid</td>
         <td> Gerhard and Brockmann</td>
         <td> Christian"</td>
-        <td>Organizational; Project</td>
-        <td>Organizational</td>
+        <td>Organisational; Project</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2008</td>
         <td>The inherent complexity of large scale engineering projects</td>
@@ -1143,7 +1143,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>yes</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Systemize drivers of complexity</td>
         <td>Complexity factors</td>
         <td>Concept of complexity driver classification</td>
@@ -1155,8 +1155,8 @@
         <td>"Gorzeń-Mitka</td>
         <td> Iwona and Okręglicka</td>
         <td> Małgorzata"</td>
-        <td>Organizational</td>
-        <td>Organizational</td>
+        <td>Organisational</td>
+        <td>Organisational</td>
         <td>inproceedings</td>
         <td>2015</td>
         <td>Review of complexity drivers in enterprise</td>
@@ -1165,7 +1165,7 @@
         <td>gruhn2007approaches</td>
         <td>Not Applicable</td>
         <td>Not Applicable</td>
-        <td>business process;business process execution language;outgoing transition;business process modeling and notation;nest depth</td>
+        <td>business process;business process execution language;outgoing transition;business process model and notation;nest depth</td>
         <td>yes</td>
         <td>Business Process Management</td>
         <td>"Defining and using cognitive metrics</td>
@@ -1205,7 +1205,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>no</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Extending complexity model</td>
         <td>Complexity metrics development</td>
         <td>more comprehensive model of project complexity</td>
@@ -1217,8 +1217,8 @@
         <td>"Gul</td>
         <td> Saleem and Khan</td>
         <td> Shahnawaz"</td>
-        <td>Organizational; Project</td>
-        <td>Organizational</td>
+        <td>Organisational; Project</td>
+        <td>Organisational</td>
         <td>inproceedings</td>
         <td>2011</td>
         <td>Revisiting project complexity: Towards a comprehensive model of project complexity</td>
@@ -1235,7 +1235,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>yes</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Understanding and explaining complexity</td>
         <td>Complexity factors</td>
         <td>Review</td>
@@ -1247,8 +1247,8 @@
         <td>"Gutierrez</td>
         <td> Claudia and Hussein</td>
         <td> Bassam"</td>
-        <td>Organizational; Project</td>
-        <td>Organizational</td>
+        <td>Organisational; Project</td>
+        <td>Organisational</td>
         <td>inproceedings</td>
         <td>2014</td>
         <td>An extended literature review of organizational factors impacting project management complexity</td>
@@ -1267,8 +1267,8 @@
         <td>Organizational information</td>
         <td>Other</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
-        <td>Analyzing complexity factors</td>
+        <td>Organisational Sciences; Decision-making</td>
+        <td>Analysing complexity factors</td>
         <td>Complexity factors</td>
         <td>Conceptual framework of task complexity</td>
         <td>New framework</td>
@@ -1277,8 +1277,8 @@
         <td>no</td>
         <td>Empirical</td>
         <td>Dong-Han Ham and Jinkyun Park and Wondea Jung</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2012</td>
         <td>Model-based identification and use of task complexity factors of human integrated systems</td>
@@ -1388,7 +1388,7 @@
         <td>Business textual information</td>
         <td>no</td>
         <td>Linguistics; Human Sciences</td>
-        <td>Assessing and analyzing textual complexity</td>
+        <td>Assessing and analysing textual complexity</td>
         <td>Complexity measurements</td>
         <td>Specific application area - Kuwaiti corporate annual report footnotes</td>
         <td>Specific application area</td>
@@ -1475,7 +1475,7 @@
         <td>Unassigned</td>
         <td>no</td>
         <td>Corporate Finance</td>
-        <td>"Studying influence of content/ textual complexity of accounting narratives on level of investments across the countires</td>
+        <td>"Studying influence of content/ textual complexity of accounting narratives on level of investments across the countries</td>
         <td> on decision-making"</td>
         <td>Approach extension</td>
         <td>Corporate reports</td>
@@ -1641,7 +1641,7 @@
         <td>Business textual information</td>
         <td>no</td>
         <td>Linguistics</td>
-        <td>Assessing and analyzing textual complexity</td>
+        <td>Assessing and analysing textual complexity</td>
         <td>Complexity measurements</td>
         <td>"Specific application area - evaluating the mission statements of fortune 500 firms; covers two uninvestigated perspectives</td>
         <td> (i) on the basis of operation and (ii) continent of origin"</td>
@@ -1672,8 +1672,8 @@
         <td>Business process descriptions</td>
         <td>Business textual information</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
-        <td>Analyzing complexity factors</td>
+        <td>Organisational Sciences; Decision-making</td>
+        <td>Analysing complexity factors</td>
         <td>Complexity factors</td>
         <td>Focus on the role of complexity in new product development</td>
         <td>Specific application area</td>
@@ -1684,8 +1684,8 @@
         <td>"Kim</td>
         <td> Jongbae and Wilemon</td>
         <td> David"</td>
-        <td>Organizational; Production</td>
-        <td>Organizational</td>
+        <td>Organisational; Production</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2003</td>
         <td>Sources and assessment of complexity in NPD projects</td>
@@ -1736,7 +1736,7 @@
         <td>Software Engineering</td>
         <td>Proposing complexity metrics</td>
         <td>Complexity metrics development</td>
-        <td>Novel integrated approach - to analyze complexity of business process models with rules</td>
+        <td>Novel integrated approach - to analyse complexity of business process models with rules</td>
         <td>New approach</td>
         <td>Complexity analysis model</td>
         <td>Complexity measurement approach</td>
@@ -1766,9 +1766,9 @@
         <td>"Examining the relationship between textual complexity</td>
         <td> online review helpfulness and rating score"</td>
         <td>Complexity effects</td>
-        <td>Specific application area - helpfullness of online reviews</td>
+        <td>Specific application area - helpfulness of online reviews</td>
         <td>Specific application area</td>
-        <td>Theorectical model; Study findings</td>
+        <td>Theoretical model; Study findings</td>
         <td>Complexity effects</td>
         <td>yes</td>
         <td>Empirical</td>
@@ -1794,7 +1794,7 @@
         <td>Business process model</td>
         <td>Business process models</td>
         <td>no</td>
-        <td>Human Sciences; Cognitive Sciences; Organizational Sciences</td>
+        <td>Human Sciences; Cognitive Sciences; Organisational Sciences</td>
         <td>Identifying and reducing complexity</td>
         <td>Complexity factors</td>
         <td>Novel approach - focus on the visualization of business process models to reduce the external cognitive complexity</td>
@@ -1848,12 +1848,12 @@
         <td>complexity;digitalization;work organization;cooperative forms of work</td>
         <td>no</td>
         <td>Business Administration</td>
-        <td>Analyzing the effects complexity and digitalization on cooperative forms of work in production system</td>
+        <td>Analysing the effects complexity and digitalization on cooperative forms of work in production system</td>
         <td>Approach extension</td>
         <td>Literature; Semi-structured expert interviews</td>
         <td>Other; Case studies and interviews</td>
         <td>no</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Systemize drivers of complexity</td>
         <td>Complexity factors</td>
         <td>Focus on complexity drivers and cooperative forms of work</td>
@@ -1869,8 +1869,8 @@
         <td> Verena and Przybysz</td>
         <td> Philipp and Mütze-Niewöhner</td>
         <td> Susanne"</td>
-        <td>Organizational</td>
-        <td>Organizational</td>
+        <td>Organisational</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2018</td>
         <td>Complexity drivers in digitalized work systems: implications for cooperative forms of work</td>
@@ -1912,13 +1912,13 @@
         <td>Unassigned</td>
         <td>no</td>
         <td>eCommerce</td>
-        <td>Benchmarking of web pages using readability</td>
+        <td>Benchmarking of webpages using readability</td>
         <td>Approach extension</td>
         <td>Textual data in webpages</td>
         <td>Business textual information</td>
         <td>no</td>
         <td>Linguistics</td>
-        <td>Assessing and analyzing textual complexity</td>
+        <td>Assessing and analysing textual complexity</td>
         <td>Complexity measurements</td>
         <td>Specific application area - B2B websites</td>
         <td>Specific application area</td>
@@ -1980,7 +1980,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>yes</td>
-        <td>Human Sciences; Cognitive Sciences; Organizational Sciences</td>
+        <td>Human Sciences; Cognitive Sciences; Organisational Sciences</td>
         <td>Understanding and explaining complexity</td>
         <td>Complexity studies review; Complexity metrics development</td>
         <td>Review</td>
@@ -1992,8 +1992,8 @@
         <td>"Liu</td>
         <td> Peng and Li</td>
         <td> Zhizhong"</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2012</td>
         <td>Task complexity: A review and conceptualization framework</td>
@@ -2010,7 +2010,7 @@
         <td>Business process descriptions</td>
         <td>Business textual information</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Proposing a measurement model of complexity</td>
         <td>Complexity metrics development</td>
         <td>Novel perspective on project complexity and application area - large scale construction projects</td>
@@ -2025,8 +2025,8 @@
         <td> Hongli and Le</td>
         <td> Yun and Shi</td>
         <td> Qian"</td>
-        <td>Organizational; Project</td>
-        <td>Organizational</td>
+        <td>Organisational; Project</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2015</td>
         <td>Measurement model of project complexity for large-scale projects from task and organization perspective</td>
@@ -2043,7 +2043,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>yes</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Investigating the state-of-the-art and future research directions</td>
         <td>Complexity studies review</td>
         <td>Review</td>
@@ -2057,8 +2057,8 @@
         <td> Qinghua and Jaselskis</td>
         <td> Edward J and Xie</td>
         <td> Jianxun"</td>
-        <td>Organizational; Project</td>
-        <td>Organizational</td>
+        <td>Organisational; Project</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2017</td>
         <td>Construction project complexity: research trends and implications</td>
@@ -2070,13 +2070,13 @@
         <td>readability;design quality;code smell</td>
         <td>no</td>
         <td>Software Engineering</td>
-        <td>Identifying better code readability metrics that should have an important affect on defect prediciton and code quality</td>
+        <td>Identifying better code readability metrics that should have an important effect on defect prediction and code quality</td>
         <td>Metrics extension</td>
         <td>Software programs</td>
         <td>Software and Architectures</td>
         <td>no</td>
         <td>Software Engineering</td>
-        <td>Analyzing code readability and design quality</td>
+        <td>Analysing code readability and design quality</td>
         <td>Complexity effects</td>
         <td>Focus on how software code readability evolves over time and how that impacts design quality of software</td>
         <td>Complexity effect analysis</td>
@@ -2130,7 +2130,7 @@
         <td>marin2015metrics</td>
         <td>Not specified</td>
         <td>Not specified</td>
-        <td>case management;case handling;cmmn;business process modeling and notation;modeling complexity;complexity metrics;process modeling complexity</td>
+        <td>case management;case handling;case management model and notation;business process model and notation;modeling complexity;complexity metrics;process modeling complexity</td>
         <td>no</td>
         <td>Business Process Management</td>
         <td>Refine theoretical validation; conduct empirical validation</td>
@@ -2169,7 +2169,7 @@
         <td>Business process descriptions</td>
         <td>Business textual information</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making; System Theory</td>
+        <td>Organisational Sciences; Decision-making; System Theory</td>
         <td>Reducing the effects of complexity</td>
         <td>Complexity effects</td>
         <td>Novel approach - to measure perceived complexity</td>
@@ -2185,8 +2185,8 @@
         <td> Gunnar and Fasth</td>
         <td> Åsa and Davidsson</td>
         <td> Anna"</td>
-        <td>Organizational; Production</td>
-        <td>Organizational</td>
+        <td>Organisational; Production</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2012</td>
         <td>Testing complexity index-a method for measuring perceived production complexity</td>
@@ -2227,7 +2227,7 @@
         <td>Unassigned</td>
         <td>no</td>
         <td>Business Process Management</td>
-        <td>More theoretical verifications and emipirical validations</td>
+        <td>More theoretical verifications and empirical validations</td>
         <td>New validation studies</td>
         <td>Business process model</td>
         <td>Business process models</td>
@@ -2262,7 +2262,7 @@
         <td>Software characteristics</td>
         <td>Software and Architectures</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making; System Theory</td>
+        <td>Organisational Sciences; Decision-making; System Theory</td>
         <td>Developing measures to assess and categorize systems in terms of two dimensions of complexity</td>
         <td>Complexity metrics development</td>
         <td>Novel approach</td>
@@ -2274,8 +2274,8 @@
         <td>"Meyer</td>
         <td> Marl H and Curley</td>
         <td> Kathleen Foley"</td>
-        <td>Organizational; Management of Software Development Projects</td>
-        <td>Organizational</td>
+        <td>Organisational; Management of Software Development Projects</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>1995</td>
         <td>The impact of knowledge and technology complexity on information systems development</td>
@@ -2294,7 +2294,7 @@
         <td>Business textual information</td>
         <td>no</td>
         <td>Linguistics; Human Sciences</td>
-        <td>Assessing and analyzing textual complexity</td>
+        <td>Assessing and analysing textual complexity</td>
         <td>Complexity measurements</td>
         <td>Specific application area - Vine websites</td>
         <td>Specific application area</td>
@@ -2355,7 +2355,7 @@
         <td>Not Applicable</td>
         <td>Not Applicable</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Benefitting from complexity</td>
         <td>Reasons for applying complexity metrics</td>
         <td>Finding benefits in complexity</td>
@@ -2368,8 +2368,8 @@
         <td> Martin and Weill</td>
         <td> Peter and Woerner</td>
         <td> Stephanie L"</td>
-        <td>Organizational</td>
-        <td>Organizational</td>
+        <td>Organisational</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2014</td>
         <td>Revisiting complexity in the digital age</td>
@@ -2386,7 +2386,7 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>yes</td>
-        <td>Organizational Sciences; Psychology</td>
+        <td>Organisational Sciences; Psychology</td>
         <td>Reviewing complexity concepts and approaches</td>
         <td>Complexity studies review</td>
         <td>Review</td>
@@ -2397,8 +2397,8 @@
         <td>Not Applicable</td>
         <td>"Modrick</td>
         <td> John A"</td>
-        <td>Organizational</td>
-        <td>Organizational</td>
+        <td>Organisational</td>
+        <td>Organisational</td>
         <td>inproceedings</td>
         <td>1992</td>
         <td>Review of concepts and approaches to complexity</td>
@@ -2572,7 +2572,7 @@
         <td>Organizational information</td>
         <td>Other</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Identifying and reducing complexity</td>
         <td>Complexity factors</td>
         <td>Needless complexity</td>
@@ -2582,8 +2582,8 @@
         <td>Not Applicable</td>
         <td>Theoretical</td>
         <td>Eric G. Olson and Sara J. Moulton Reger and David D. Singer</td>
-        <td>Organizational; Process</td>
-        <td>Organizational</td>
+        <td>Organisational; Process</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2010</td>
         <td>Finding and reducing needless complexity</td>
@@ -2634,10 +2634,10 @@
         <td>Literature</td>
         <td>Not Applicable</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Developing of a best-practice task procedure</td>
         <td>Complexity metrics development; Reasons for applying complexity metrics</td>
-        <td>Deepdive on proceduralized tasks</td>
+        <td>Deep dive on proceduralised tasks</td>
         <td>Specific research artefacts</td>
         <td>Study findings</td>
         <td>Complexity measurement approach</td>
@@ -2645,8 +2645,8 @@
         <td>Not Applicable</td>
         <td>"Park</td>
         <td> Jinkyun"</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>incollection</td>
         <td>2009</td>
         <td>Complexity of Proceduralized Tasks</td>
@@ -2663,7 +2663,7 @@
         <td>Literature; Expert case studies</td>
         <td>Other; Case studies and interviews</td>
         <td>no</td>
-        <td>Organizational Sciences; Cognitive Sciences; Decision-making</td>
+        <td>Organisational Sciences; Cognitive Sciences; Decision-making</td>
         <td>Investigate search strategies and decision-making by different degree of the information/ task complexity</td>
         <td>Reasons for applying complexity metrics</td>
         <td>Focus on the relation between information processing and task complexity</td>
@@ -2674,8 +2674,8 @@
         <td>Empirical</td>
         <td>"Payne</td>
         <td> John W"</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>1976</td>
         <td>Task complexity and contingent processing in decision making: An information search and protocol analysis</td>
@@ -2689,7 +2689,7 @@
         <td>Business Process Management</td>
         <td>"Focus on the consumption side of process models</td>
         <td> by incorporating eye-tracking in studies into the production side</td>
-        <td> i.e. the creation and the process of process modeling"</td>
+        <td> i.e. the creation and the process of process modelling"</td>
         <td>New validation studies</td>
         <td>Business process model</td>
         <td>Business process models</td>
@@ -2727,7 +2727,7 @@
         <td>Business textual information</td>
         <td>no</td>
         <td>Linguistics</td>
-        <td>Assessing and analyzing textual complexity</td>
+        <td>Assessing and analysing textual complexity</td>
         <td>Complexity measurements</td>
         <td>Empirical study findings adding to the existing body of knowledge</td>
         <td>Empirical study findings</td>
@@ -2752,7 +2752,7 @@
         <td>business process model;process diagram;complexity measurement;metrics;systematic literature review</td>
         <td>yes</td>
         <td>Business Process Management</td>
-        <td>The extension of the developed metrics catalog by considering more attributes of process model complexity metrics</td>
+        <td>The extension of the developed metrics catalogue by considering more attributes of process model complexity metrics</td>
         <td>Metrics extension</td>
         <td>Literature</td>
         <td>Not Applicable</td>
@@ -2849,7 +2849,7 @@
         <td>Organizational information</td>
         <td>Other</td>
         <td>no</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Defining a fit between task and technology</td>
         <td>Complexity metrics development</td>
         <td>Theory - Technological Support for Group Tasks</td>
@@ -2862,8 +2862,8 @@
         <td> Ajaz R and Turoff</td>
         <td> Murray and Hiltz</td>
         <td> Starr Roxanne"</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>inproceedings</td>
         <td>1997</td>
         <td>Task and technology interaction (TTI): a theory of technological support for group tasks</td>
@@ -2880,7 +2880,7 @@
         <td>Business process descriptions</td>
         <td>Business textual information</td>
         <td>no</td>
-        <td>Software Engineering; Organizational Sciences; Decision-making</td>
+        <td>Software Engineering; Organisational Sciences; Decision-making</td>
         <td>Proposing a complexity management model</td>
         <td>Complexity metrics development</td>
         <td>Focus on large business organizations</td>
@@ -2891,8 +2891,8 @@
         <td>Empirical</td>
         <td>"Rennung</td>
         <td> Frank Martin"</td>
-        <td>Organizational; Process</td>
-        <td>Organizational</td>
+        <td>Organisational; Process</td>
+        <td>Organisational</td>
         <td>phdthesis</td>
         <td>2016</td>
         <td>Managing complexity in service processes. The case of large business organizations</td>
@@ -3031,8 +3031,8 @@
         <td> Inge and Wynn</td>
         <td> Moe Thandar and Reijers</td>
         <td> Hajo A"</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2020</td>
         <td>Robotic Process Automation Contemporary themes and challenges</td>
@@ -3102,7 +3102,7 @@
         <td>sanchez2010prediction</td>
         <td>Not specified</td>
         <td>Not specified</td>
-        <td>business process measurement;correlation analysis;regression analysis;business process modeling and notation </td>
+        <td>business process measurement;correlation analysis;regression analysis;business process model and notation </td>
         <td>no</td>
         <td>Business Process Management</td>
         <td>Further validation and actual applicability of process model metrics</td>
@@ -3146,7 +3146,7 @@
         <td>Business textual information</td>
         <td>no</td>
         <td>Linguistics; Human Sciences</td>
-        <td>Assessing and analyzing textual complexity</td>
+        <td>Assessing and analysing textual complexity</td>
         <td>Complexity measurements</td>
         <td>Empirical study findings adding to the existing body of knowledge</td>
         <td>Empirical study findings</td>
@@ -3216,7 +3216,7 @@
         <td>Business textual information</td>
         <td>no</td>
         <td>Linguistics</td>
-        <td>Assessing and analyzing textual complexity</td>
+        <td>Assessing and analysing textual complexity</td>
         <td>Complexity measurements</td>
         <td>Specific application area - Tourism websites in the Middle East</td>
         <td>Specific application area</td>
@@ -3275,8 +3275,8 @@
         <td>Organizational information</td>
         <td>Other</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
-        <td>Analyzing dependency between standardization and complexity</td>
+        <td>Organisational Sciences; Decision-making</td>
+        <td>Analysing dependency between standardization and complexity</td>
         <td>Complexity factors</td>
         <td>"Specific application area - relationship between business process complexity</td>
         <td> business process standardization and standardization effort"</td>
@@ -3289,8 +3289,8 @@
         <td> Markus and Rosenkranz</td>
         <td> Christoph and Holten</td>
         <td> Roland"</td>
-        <td>Organizational; Process</td>
-        <td>Organizational</td>
+        <td>Organisational; Process</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2012</td>
         <td>The impact of business process complexity on business process standardization</td>
@@ -3333,7 +3333,7 @@
         <td>business enterprise;complexity theory;management strategy;germany</td>
         <td>no</td>
         <td>Software Engineering</td>
-        <td>Finding the relationship between Enterprise System complexity and organization performance; Further validations with different organization settings</td>
+        <td>Finding the relationship between Enterprise System complexity and organisation performance; Further validations with different organisation settings</td>
         <td>Complexity effects; New validation studies</td>
         <td>Enterprise Systems Infrastructure</td>
         <td>Software and Architectures</td>
@@ -3375,7 +3375,7 @@
         <td>Literature; Expert case studies; Qualitative interviews</td>
         <td>Other; Case studies and interviews</td>
         <td>no</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Proving dependency between complexity and communication</td>
         <td>Complexity effects</td>
         <td>Study focus - Relationships between Project Complexity and Communication</td>
@@ -3388,8 +3388,8 @@
         <td> Reid Robert and Aranda-Mena</td>
         <td> Guillermo and Haymaker</td>
         <td> John Riker"</td>
-        <td>Organizational; Project</td>
-        <td>Organizational</td>
+        <td>Organisational; Project</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2013</td>
         <td>Relationships between project complexity and communication</td>
@@ -3406,10 +3406,10 @@
         <td>Business process descriptions</td>
         <td>Business textual information</td>
         <td>no</td>
-        <td>Software Engineering; Graph Theory; Organizational sciences; Decision-making; Complexity Theory</td>
+        <td>Software Engineering; Graph Theory; Organisational sciences; Decision-making; Complexity Theory</td>
         <td>Building standardized complexity framework</td>
         <td>Complexity metrics development</td>
-        <td>Novel integrated approach - to analyze business process complexity</td>
+        <td>Novel integrated approach - to analyse business process complexity</td>
         <td>New framework</td>
         <td>Complexity analysis</td>
         <td>Complexity measurements</td>
@@ -3461,7 +3461,7 @@
         <td>workplace creativity;work autonomy;task complexity</td>
         <td>no</td>
         <td>Business Administration</td>
-        <td>"Further case studies in different domains; conisderation of further factors influencing the creativity such as supervisory support</td>
+        <td>"Further case studies in different domains; consideration of further factors influencing the creativity such as supervisory support</td>
         <td> role model</td>
         <td> mood of the employee</td>
         <td> intrinsic motivation and self-efficacy"</td>
@@ -3469,7 +3469,7 @@
         <td>Literature; Qualitative interviews</td>
         <td>Other; Case studies and interviews</td>
         <td>no</td>
-        <td>Organizational Sciences</td>
+        <td>Organisational Sciences</td>
         <td>Examining creativity and task complexity</td>
         <td>Reasons for applying complexity metrics</td>
         <td>Focus on the relation of task complexity and work creativity</td>
@@ -3479,8 +3479,8 @@
         <td>no</td>
         <td>Empirical</td>
         <td>Surendra Kumar Sia and Aneesh V. Appu</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2015</td>
         <td>Work Autonomy and Workplace Creativity: Moderating Role of Task Complexity</td>
@@ -3499,7 +3499,7 @@
         <td>Business textual information</td>
         <td>no</td>
         <td>Linguistics</td>
-        <td>Assessing and analyzing textual complexity</td>
+        <td>Assessing and analysing textual complexity</td>
         <td>Complexity measurements</td>
         <td>Large-scale analysis</td>
         <td>Empirical study findings</td>
@@ -3626,7 +3626,7 @@
         <td>Software and Architectures</td>
         <td>no</td>
         <td>Software Engineering</td>
-        <td>Analyzing the relation between complexity and quality</td>
+        <td>Analysing the relation between complexity and quality</td>
         <td>Complexity effects</td>
         <td>Focus on relation between UI complexity and user-perceived quality in Android applications</td>
         <td>Complexity effect analysis</td>
@@ -3776,7 +3776,7 @@
         <td>business process modeling;workflow management;quality metrics</td>
         <td>no</td>
         <td>Business Process Management</td>
-        <td>The extension of the heuristic to generate optimal activity definitions; Further validations with other process modeling notations</td>
+        <td>The extension of the heuristic to generate optimal activity definitions; Further validations with other process modelling notations</td>
         <td>Approach extension; New validation studies</td>
         <td>Business process model</td>
         <td>Business process models</td>
@@ -3807,7 +3807,7 @@
         <td>business process modeling;quality metrics;connectivity;epcs </td>
         <td>no</td>
         <td>Business Process Management</td>
-        <td>Further validations with other process modeling notations; Identifying the factors that contribute to a comprehensive understanding of process model quality; Developing guidelines for process modelers to create better process models</td>
+        <td>Further validations with other process modelling notations; Identifying the factors that contribute to a comprehensive understanding of process model quality; Developing guidelines for process modelers to create better process models</td>
         <td>New validation studies; Complexity factors; Guidelines development</td>
         <td>Business process model</td>
         <td>Business process models</td>
@@ -3845,7 +3845,7 @@
         <td>Literature; Delphi expert studies</td>
         <td>Other; Case studies and interviews</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Building standardized complexity framework</td>
         <td>Complexity metrics development</td>
         <td>Review of literature to build a standardized project complexity framework</td>
@@ -3855,8 +3855,8 @@
         <td>no</td>
         <td>Theoretical</td>
         <td>Ludovic-Alexandre Vidal and Franck Marle and Jean-Claude Bocquet</td>
-        <td>Organizational; Project</td>
-        <td>Organizational</td>
+        <td>Organisational; Project</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>2013</td>
         <td>Building up a project complexity framework using an international Delphi study</td>
@@ -3876,7 +3876,7 @@
         <td>System Theory</td>
         <td>Identifying and reducing complexity</td>
         <td>Complexity factors</td>
-        <td>Novel approach - to analyze vari-</td>
+        <td>Novel approach - to analyse the variability of application architectures and an iterative decision process to determine and remove artefacts that are not required</td>
         <td>New approach</td>
         <td>Complexity reduction method</td>
         <td>Complexity reduction method</td>
@@ -3905,7 +3905,7 @@
         <td>Organizational information</td>
         <td>Other</td>
         <td>no</td>
-        <td>Organizational Sciences; Decision-making</td>
+        <td>Organisational Sciences; Decision-making</td>
         <td>Developing a theory</td>
         <td>Complexity metrics development</td>
         <td>Theory</td>
@@ -3916,8 +3916,8 @@
         <td>Theoretical</td>
         <td>"Wood</td>
         <td> Robert E"</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>article</td>
         <td>1986</td>
         <td>Task complexity: Definition of the construct</td>
@@ -3934,7 +3934,7 @@
         <td>Software programs</td>
         <td>Software and Architectures</td>
         <td>no</td>
-        <td>Software Engineering; Graph Theory; Organizational Sciences; Decision-making</td>
+        <td>Software Engineering; Graph Theory; Organisational Sciences; Decision-making</td>
         <td>Proposing complexity metrics</td>
         <td>Complexity metrics development</td>
         <td>Novel metrics of control flow complexity in program text</td>
@@ -4028,7 +4028,7 @@
         <td>Business textual information</td>
         <td>no</td>
         <td>Linguistics; Cognitive Sciences</td>
-        <td>Analyzing and predicting complexity factors</td>
+        <td>Analysing and predicting complexity factors</td>
         <td>Complexity factors</td>
         <td>Application area - prediction of task complexity in crowdsourcing</td>
         <td>Specific application area</td>
@@ -4041,8 +4041,8 @@
         <td> Judith and Demartini</td>
         <td> Gianluca and Bozzon</td>
         <td> Alessandro"</td>
-        <td>Organizational; Tasks</td>
-        <td>Organizational</td>
+        <td>Organisational; Tasks</td>
+        <td>Organisational</td>
         <td>inproceedings</td>
         <td>2016</td>
         <td>Modeling task complexity in crowdsourcing</td>
