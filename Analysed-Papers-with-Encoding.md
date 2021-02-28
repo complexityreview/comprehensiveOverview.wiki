@@ -2,32 +2,32 @@
 
 <table>
     <tr>
-        <td>BibRef</td>
-        <td>Application case</td>
-        <td>Application case_Grouped</td>
-        <td>AuthorsKeywords</td>
-        <td>Critical review</td>
-        <td>Focus area</td>
-        <td>Future research</td>
-        <td>FutureResearch_Grouped</td>
-        <td>Input</td>
-        <td>Input_Grouped</td>
-        <td>Literature analysis paper</td>
-        <td>Metrics Origin</td>
-        <td>Motivation</td>
-        <td>Motivation_Grouped</td>
-        <td>Novelty</td>
-        <td>Novelty_Grouped</td>
-        <td>Output</td>
-        <td>Output_Grouped</td>
-        <td>Tool support</td>
-        <td>Validation</td>
-        <td>author</td>
-        <td>complexitySubType</td>
-        <td>complexityType</td>
-        <td>entrytype</td>
-        <td>publicationyear</td>
-        <td>title</td>
+        <td><b>BibRef</b></td>
+        <td><b>Application case</b></td>
+        <td><b>Application case_Grouped</b></td>
+        <td><b>AuthorsKeywords</b></td>
+        <td><b>Critical review</b></td>
+        <td><b>Focus area</b></td>
+        <td><b>Future research</b></td>
+        <td><b>FutureResearch_Grouped</b></td>
+        <td><b>Input</b></td>
+        <td><b>Input_Grouped</b></td>
+        <td><b>Literature analysis paper</b></td>
+        <td><b>Metrics Origin</b></td>
+        <td><b>Motivation</b></td>
+        <td><b>Motivation_Grouped</b></td>
+        <td><b>Novelty</b></td>
+        <td><b>Novelty_Grouped</b></td>
+        <td><b>Output</b></td>
+        <td><b>Output_Grouped</b></td>
+        <td><b>Tool support</b></td>
+        <td><b>Validation</b></td>
+        <td><b>author</b></td>
+        <td><b>complexitySubType</b></td>
+        <td><b>complexityType</b></td>
+        <td><b>entrytype</b></td>
+        <td><b>publicationyear</b></td>
+        <td><b>title</b></td>
     </tr>
     <tr>
         <td>ajina2016guiding</td>
