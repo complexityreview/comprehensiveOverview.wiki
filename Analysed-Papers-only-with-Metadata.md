@@ -2,7 +2,7 @@
 
 <table>
     <tr>
-        <td>ID</td>
+        <td><b>ID</b></td>
         <td>complexity</td>
         <td>ENTRYTYPE</td>
         <td>author</td>
