@@ -57,7 +57,3 @@ This page is about the study that provides a comprehensive overview of complexit
 </div>
 
 </br>
-
-[Analyzed Papers with encoding](https://github.com/complexityreview/jbr/wiki/Analyzed-Papers)
-
-[Analyzed Papers only with metadata](https://github.com/complexityreview/jbr/wiki/Analyzed-Papers-only-Metadata)
