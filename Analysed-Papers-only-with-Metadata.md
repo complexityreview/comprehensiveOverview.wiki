@@ -3,22 +3,22 @@
 <table>
     <tr>
         <td><b>ID</b></td>
-        <td>complexity</td>
-        <td>ENTRYTYPE</td>
-        <td>author</td>
-        <td>booktitle</td>
-        <td>institution</td>
-        <td>journal</td>
-        <td>number</td>
-        <td>organization</td>
-        <td>pages</td>
-        <td>publisher</td>
-        <td>school</td>
-        <td>title</td>
-        <td>volume</td>
-        <td>year</td>
-        <td>link</td>
-        <td>abstract</td>
+        <td><b>complexity</b></td>
+        <td><b>ENTRYTYPE</b></td>
+        <td><b>author</b></td>
+        <td><b>booktitle</b></td>
+        <td><b>institution</b></td>
+        <td><b>journal</b></td>
+        <td><b>number</b></td>
+        <td><b>organization</b></td>
+        <td><b>pages</b></td>
+        <td><b>publisher</b></td>
+        <td><b>school</b></td>
+        <td><b>title</b></td>
+        <td><b>volume</b></td>
+        <td><b>year</b></td>
+        <td><b>link</b></td>
+        <td><b>abstract</b></td>
     </tr>
     <tr>
         <td>wood1986task</td>
